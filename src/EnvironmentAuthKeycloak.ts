@@ -15,10 +15,4 @@ export interface EnvironmentAuthKeycloak {
      */
     realm: string
 
-    /**
-     * public client id used by the browser. shared by every project in the
-     * environment unless a project overrides it.
-     */
-    clientId: string
-
 }
