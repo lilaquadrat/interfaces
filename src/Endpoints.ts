@@ -23,4 +23,20 @@ export interface Endpoints {
      */
     secure: string
 
+    /**
+     * base url of the chat api, e.g. `https://chat.lilaquadrat.dev`.
+     * omitted when the environment does not run chat.
+     */
+    chat?: string
+
+    /**
+     * websocket base of the chat service, e.g. `wss://chat-ws.lilaquadrat.dev`.
+     */
+    websocket?: string
+
+    /**
+     * base url of the studio-push api.
+     */
+    push?: string
+
 }

@@ -2,6 +2,7 @@ import { ObjectId } from "mongodb";
 import {Agreement} from "./Agreement";
 import { ListCategory } from "./ListCategory";
 import { ListContent } from "./ListContent";
+import { ListLinkItem } from "./ListLinkItem";
 import { EmailsContent } from "./EmailsContent";
 
 export interface List {
@@ -18,6 +19,11 @@ export interface List {
   end?: string
 
   location?: string
+
+  /**
+   * external links shown with the list, e.g. a website or a ticket shop.
+   */
+  links?: ListLinkItem[]
 
   participants?: {
       max?: number

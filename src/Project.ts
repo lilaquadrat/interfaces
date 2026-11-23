@@ -52,6 +52,12 @@ export interface Project {
    */
   login?: ProjectLogin
 
+  /**
+   * the project runs the chat for its site; only meaningful when `login` is
+   * configured.
+   */
+  chat?: boolean
+
   analytics?: ProjectAnalytics
 
 }
