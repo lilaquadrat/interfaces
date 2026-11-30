@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [2.4.1](https://github.com/lilaquadrat/interfaces/compare/v2.4.0...v2.4.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **package:** ship lib in the published tarball ([3b21700](https://github.com/lilaquadrat/interfaces/commit/3b217008ee60f6393314ac46084225b9e44ad5e0))
+
 ## [2.4.0](https://github.com/lilaquadrat/interfaces/compare/v2.3.0...v2.4.0) (2026-11-30)
 
 
