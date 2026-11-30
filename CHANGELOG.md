@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [2.4.0](https://github.com/lilaquadrat/interfaces/compare/v2.3.0...v2.4.0) (2026-11-30)
+
+
+### Features
+
+* add list participant state settings ([4e9734c](https://github.com/lilaquadrat/interfaces/commit/4e9734ce32b3075ab472f15748f0738a08a7a362))
+
 ## [2.3.0](https://github.com/lilaquadrat/interfaces/compare/v2.2.1...v2.3.0) (2026-11-23)
 
 
