@@ -3,6 +3,8 @@ import {Agreement} from "./Agreement";
 import { ListCategory } from "./ListCategory";
 import { ListContent } from "./ListContent";
 import { ListLinkItem } from "./ListLinkItem";
+import { ListStateSettings } from "./ListStateSettings";
+import { ListParticipants } from "./ListParticipants";
 import { EmailsContent } from "./EmailsContent";
 
 export interface List {
@@ -24,6 +26,12 @@ export interface List {
    * external links shown with the list, e.g. a website or a ticket shop.
    */
   links?: ListLinkItem[]
+
+  /**
+   * settings per participant state, keyed by `ListParticipants['state']`. A state
+   * without an entry is not configured and has no settings applied.
+   */
+  states?: Partial<Record<ListParticipants['state'], ListStateSettings>>
 
   participants?: {
       max?: number
