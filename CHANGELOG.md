@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [2.5.0](https://github.com/lilaquadrat/interfaces/compare/v2.4.1...v2.5.0) (2026-12-03)
+
+
+### Features
+
+* **CustomerPerson:** add the chat access flag ([3e3c66e](https://github.com/lilaquadrat/interfaces/commit/3e3c66e3f337e1db2b9fc8cc953621b461b1832a))
+* **Project:** add the offline flag ([b810e54](https://github.com/lilaquadrat/interfaces/commit/b810e54704b61f1f38d44f8eafea0e69368e6406))
+
 ### [2.4.1](https://github.com/lilaquadrat/interfaces/compare/v2.4.0...v2.4.1) (2026-11-30)
 
 
