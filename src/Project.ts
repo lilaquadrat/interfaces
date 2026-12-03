@@ -40,6 +40,12 @@ export interface Project {
    */
   installable?: boolean
 
+  /**
+   * the app keeps working without a connection. only meaningful when `installable`
+   * is on, which the settings UI enforces.
+   */
+  offline?: boolean
+
   payment?: ProjectPayment
 
   pwa?: ProjectPwa
