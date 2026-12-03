@@ -12,4 +12,7 @@ export interface CustomerPerson extends CustomerBase {
 
   accounts?: CustomerAccounts[]
 
+  /** the member has chat access; see the chat-list-access plan */
+  chat?: boolean
+
 }
